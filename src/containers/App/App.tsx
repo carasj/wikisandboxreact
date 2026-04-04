@@ -12,7 +12,7 @@ const App = () => {
   const pathMapping = getPathMapping();
   const currentPath =
     location.pathname
-      .split(`${stringToSlug(import.meta.env.VITE_TEAM_NAME)}`)
+      .split("scienchu_okinawa") // repo name 
       .pop() || "/";
 
   // Set Page Title
