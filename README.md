@@ -1,4 +1,6 @@
-# Team TeamName 2025 Wiki
+# Team Scienchu Okinawa 2026 Wiki Sandbox
+
+The following is the README file from the original template, only the link for cloning the was edited.
 
 This repository uses `TypeScript` and `React` to manage the wikis.
 
@@ -19,7 +21,7 @@ for web development.
 
 1. Clone the repository:
    ```bash
-   git clone https://gitlab.igem.org/templates/wiki-react-vite
+   git clone https://github.com/carasj/scienchu_okinawa.git
    cd wiki-react-vite
    ```
 2. Install the dependencies:
